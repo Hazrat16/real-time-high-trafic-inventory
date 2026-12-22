@@ -17,6 +17,10 @@ Full **pnpm monorepo**: `apps/server` (Express + Prisma + Socket.io), `apps/web`
 
 ## Quick start
 
+**Shortcut:** `make setup` once (install, migrate, seed), then `make dev`. It starts the Docker Postgres, applies migrations and runs API + web against `localhost:5433`, ignoring the `DATABASE_URL` in `apps/server/.env` unless you export one in your shell. Run `make help` for other targets.
+
+Manual steps:
+
 1. **Start Postgres**
 
    ```bash
